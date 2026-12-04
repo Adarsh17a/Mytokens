@@ -120,7 +120,3 @@ By exploring this project, you can understand:
 - How a tokenizer builds and uses a vocabulary.
 - How encoding and decoding work as inverse operations.
 - How a simple BPE implementation relates to tokenization used in language models.
-
-## License
-
-Add a license file if you intend to publish or distribute this project under a specific open-source license.
