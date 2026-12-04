@@ -1,4 +1,4 @@
-# Byte Pair Encoding (BPE) Tokenizer
+# Mytokens
 
 A hands-on Jupyter Notebook that explores **Byte Pair Encoding (BPE)**, a subword tokenization technique used in language models. The project implements the core BPE workflow in Python, tests encoding and decoding, demonstrates regex-based text pre-tokenization, and compares the results with OpenAI's `tiktoken` library.
 
